@@ -2,7 +2,7 @@
 
 I build and run the systems a small business depends on: websites, automations, Salesforce and hands-on IT. Based in Richmond, VA, and open to full-time roles and contract work.
 
-- **Portfolio:** [ajstegeman.pages.dev](https://ajstegeman.pages.dev)
+- **Portfolio:** [stegemanlabs.com](https://stegemanlabs.com)
 - **LinkedIn:** [andrei-stegeman](https://www.linkedin.com/in/andrei-stegeman-249520185/)
 - **Email:** a.stegeman00@gmail.com
 
